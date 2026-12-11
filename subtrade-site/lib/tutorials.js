@@ -7,6 +7,29 @@
 // series (optional): { name, part, of } links the parts with Previous / Next buttons.
 export const tutorials = [
   {
+    slug: 'connect-claude-subtrade-software',
+    title: 'Connect Claude to SubTrade',
+    blurb: 'Hook your own Claude account to SubTrade once, then ask it to do the work in plain words.',
+    videoId: 'lASfIRCdCpw',
+    published: '2026-12-10',
+    pdf: '/guides/subtrade-claude-guide.pdf',
+    content: {
+      lead: `Connect your own Claude account to SubTrade once. Then ask it in plain words to draw takeoffs, price estimates, start quotations and check who's on site.`,
+      learnTitle: `In this video you'll learn how to:`,
+      learn: [
+        `Find the Claude page in SubTrade and copy the connection address`,
+        `Add SubTrade as a custom connector in Claude`,
+        `Sign in with your own SubTrade login and connect`,
+        `See what Claude can do: takeoff, estimates, proposals, schedule and time`,
+        `Give each role access to Claude from the Roles page`,
+      ],
+      body: [
+        `Claude is included with SubTrade at no extra cost. Nothing gets saved until you say yes, and Claude can only do what your role in SubTrade allows.`,
+        `Download the PDF guide below for your team.`,
+      ],
+    },
+  },
+  {
     slug: 'proposal-templates-subtrade-software',
     title: 'Proposals: build templates and send for e-signature',
     blurb: 'Set your brand once, lay out the page your way, attach your docs and get the job signed online.',
