@@ -22,7 +22,7 @@ const cols = [
     title: 'Project Management',
     items: [
       ['🏆', 'Bid Manager', 'Tenders, vendor pricing & win rate', '/construction-management-features/bid-manager'],
-      ['📏', 'Takeoff & Estimates', 'Measure drawings, price the bid', '/construction-management-features/takeoff-and-estimating-software'],
+      ['📏', 'Takeoff & Estimates', 'Measure drawings, price the bid', '/construction-management-features/takeoff-and-estimating-software', true],
       ['✍️', 'Custom Proposal + E-Signature', 'Proposal builder, signed online', '/construction-management-features/construction-proposal-software'],
       ['🗓️', 'Project Schedule', 'Gantt, baseline & master schedule', '/construction-management-features/construction-gantt-chart-software'],
       ['📊', 'Dashboard', 'Live cost & project overview', '/construction-management-features/project-dashboard'],
@@ -83,10 +83,10 @@ export default function MegaMenu() {
             {cols.map((c) => (
               <div className="mega-col" key={c.title}>
                 <b>{c.title}</b>
-                {c.items.map(([icon, name, sub, href]) => (
-                  <Link href={href} className="mega-item" key={name}>
+                {c.items.map(([icon, name, sub, href, isNew]) => (
+                  <Link href={href} className={`mega-item${isNew ? ' mega-item-new' : ''}`} key={name}>
                     <span>
-                      <span className="mega-item-name">{name}</span>
+                      <span className="mega-item-name">{name}{isNew && <span className="new-tag">New</span>}</span>
                       <span className="mega-item-sub">{sub}</span>
                     </span>
                   </Link>

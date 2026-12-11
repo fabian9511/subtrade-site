@@ -1154,6 +1154,15 @@ main > section.section { padding: 96px 0; }
   color: #9a3412; background: var(--chalk-soft); border: 1px solid rgba(232, 84, 43, 0.35);
   padding: 2px 6px; border-radius: 999px;
 }
+/* a newly released feature in the menus */
+.mega-item-new, .mnav-item-new { background: var(--chalk-soft); border-left: 3px solid var(--chalk); }
+.mega-item-new:hover { background: var(--chalk-soft); }
+.new-tag {
+  display: inline-block; vertical-align: 2px; margin-left: 8px;
+  font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: #fff; background: var(--chalk);
+  padding: 2px 7px; border-radius: 999px;
+}
 .mega-promo {
   background: #10151d;
   border-radius: 10px;

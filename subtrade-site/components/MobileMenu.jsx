@@ -28,7 +28,7 @@ const cols = [
     title: 'Project Management',
     items: [
       ['🏆', 'Bid Manager', 'Tenders, vendor pricing & win rate', '/construction-management-features/bid-manager'],
-      ['📏', 'Takeoff & Estimates', 'Measure drawings, price the bid', '/construction-management-features/takeoff-and-estimating-software'],
+      ['📏', 'Takeoff & Estimates', 'Measure drawings, price the bid', '/construction-management-features/takeoff-and-estimating-software', true],
       ['✍️', 'Custom Proposal + E-Signature', 'Proposal builder, signed online', '/construction-management-features/construction-proposal-software'],
       ['🗓️', 'Project Schedule', 'Gantt, baseline & master schedule', '/construction-management-features/construction-gantt-chart-software'],
       ['📊', 'Dashboard', 'Live cost & project overview', '/construction-management-features/project-dashboard'],
@@ -117,11 +117,11 @@ export default function MobileMenu() {
           {cols.map((c) => (
             <div className="mnav-group" key={c.title}>
               <b>{c.title}</b>
-              {c.items.map(([icon, name, sub, href]) => (
-                <Link href={href} className="mnav-item" key={name} onClick={close}>
+              {c.items.map(([icon, name, sub, href, isNew]) => (
+                <Link href={href} className={`mnav-item${isNew ? ' mnav-item-new' : ''}`} key={name} onClick={close}>
                   <span className="mnav-ico" aria-hidden="true">{icon}</span>
                   <span className="mnav-text">
-                    <span className="mnav-name">{name}</span>
+                    <span className="mnav-name">{name}{isNew && <span className="new-tag">New</span>}</span>
                     <span className="mnav-sub">{sub}</span>
                   </span>
                 </Link>
