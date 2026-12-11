@@ -1,3 +1,7 @@
+// YouTube IDs for the three-part Takeoff & Estimate walkthrough. Used by the
+// Takeoff & Estimates feature page and the three tutorials in lib/tutorials.js.
+export const TAKEOFF_VIDEOS = { part1: '', part2: '', part3: '' };
+
 export const SIGNUP = 'https://portal.subtradesoftware.com/signup';
 export const PORTAL = 'https://portal.subtradesoftware.com';
 
@@ -648,12 +652,12 @@ export const features = [
           title: 'Every number you send, on record',
           flip: true,
           body:
-            'Proposals live on the Estimating tab with their own quote numbers. When the GC asks for changes, make a revision. The old one is kept and marked superseded, so you always know which number went out. Takeoff and estimating are coming very soon.',
+            'Proposals live on the Estimating tab with their own quote numbers. When the GC asks for changes, make a revision. The old one is kept and marked superseded, so you always know which number went out. The takeoff and the estimate sit right before the proposal, on the same tender.',
           checks: [
             'A quote number on every proposal, searchable later',
             'Send the proposal straight from the tender',
             'Revisions keep the earlier versions, marked superseded',
-            'Takeoff and estimating steps coming very soon',
+            'Takeoff and estimate on the same tender, before the proposal',
           ],
           images: ['/subtrade-bid-manager-proposals.webp'],
           imageAlt: 'The Estimating tab of a tender in SubTrade with Takeoff and Estimate marked coming soon, a Proposal step, and a proposal list with quote number, value and earlier revisions',
@@ -701,9 +705,233 @@ export const features = [
         ['What is Bid Manager in SubTrade?', 'It is where every tender you are invited to lives, from the invite to the award. A Kanban board shows every bid by stage with your pipeline value and win rate, and each tender holds its dates, contacts, scope, drawings, proposals, vendor pricing and follow-ups.'],
         ['Do my vendors need a SubTrade account to price a job?', 'No. They get an email with your logo and one link. The link opens the drawings you chose and a pricing form for their price, notes and quote. No account and no login.'],
         ['Can I track revisions to my proposals?', 'Yes. Every proposal has its own quote number. When you revise it, the earlier version is kept and marked superseded, so you always know which number went to the GC.'],
-        ['Does Bid Manager do takeoff and estimating?', 'Takeoff and estimating are coming very soon. Today the Estimating tab is where your proposals live, and the takeoff and estimate steps will slot in ahead of them.'],
+        ['Does Bid Manager do takeoff and estimating?', 'Yes. Open the takeoff from the tender, measure the drawings, price it on the Estimate tab and send the proposal, all on the same bid. See Takeoff & Estimates for the full walkthrough.'],
         ['Can I add my own bid stages?', 'Yes. The board comes with Incoming Tender, Estimating, Sent, Follow-up, Awarded, Lost and Non-tendered, and you can add custom columns to match how your shop works.'],
         ['Does Bid Manager cost extra?', 'No. It is part of SubTrade on every plan, the same as time tracking, forms and progress billing. No add-on module.'],
+      ],
+    },
+  },
+  {
+    slug: 'takeoff-and-estimating-software',
+    name: 'Takeoff & Estimates',
+    keyword: 'takeoff and estimating software for subcontractors',
+    title: 'Takeoff and Estimating Software for Subcontractors',
+    description:
+      'Construction takeoff and estimating software for subcontractors. Measure drawings, price from your own cost library, set markups and send the bid. Free trial.',
+    h1: 'Takeoff and estimating for subcontractors',
+    intro:
+      'Measure walls, ceilings and counts on the real drawings, and every quantity prices itself from your own cost library. Labour, markups, the budget and the bid report come out the other end, inside Bid Manager.',
+    points: [
+      ['Takeoff on real drawings', 'Sheets named and scaled from the title blocks. Linear, area, count and repeat.'],
+      ['Priced from your cost library', 'Items and assemblies work out their own quantities from what you measure.'],
+      ['Labour and markups your way', 'Production rates, crew hours, and markups by material, labour, subs, equipment and other.'],
+      ['From bid to budget', 'Lock the estimate as the job budget the day you win it.'],
+    ],
+    rich: {
+      heroTitle: ['Takeoff and estimating,', 'built for subcontractors'],
+      heroSub:
+        'Takeoff & Estimates runs inside Bid Manager. Open the drawings from the tender, measure walls, ceilings and counts on the real sheets, and every quantity prices itself from your own cost library. Labour, markups, alternates, the budget and the bid report come out the other end, in one app and for one price.',
+      stats: [
+        ['4 ways to measure', 'Linear, area, count, repeat'],
+        ['Your cost library', 'Items, assemblies, codes'],
+        ['Markups by kind', 'Material, labour, subs, equipment'],
+        ['One price', 'Included on every plan'],
+      ],
+      videoHero: true,
+      // YouTube IDs of the three parts. Fill in all three and the video hero,
+      // the part buttons and the VideoObject schema switch on by themselves.
+      video: {
+        id: TAKEOFF_VIDEOS.part1,
+        parts: TAKEOFF_VIDEOS.part1 && TAKEOFF_VIDEOS.part2 && TAKEOFF_VIDEOS.part3
+          ? [
+              { id: TAKEOFF_VIDEOS.part1, label: 'Part 1 · Set up your bid' },
+              { id: TAKEOFF_VIDEOS.part2, label: 'Part 2 · The takeoff' },
+              { id: TAKEOFF_VIDEOS.part3, label: 'Part 3 · The estimate' },
+            ]
+          : undefined,
+        caption: 'The full walkthrough in three parts: set up your cost library and bid, take off a real daycare job, then price it all the way to the number that goes out.',
+        title: 'Estimate and Takeoff in SubTrade, Part 1: Set Up Your Bid',
+        description:
+          'Part 1 of the SubTrade takeoff and estimating walkthrough: the Bid Manager, the cost library (items, which condition quantity each item reads, how items are bought and priced, assemblies, codes and trades), QuickBooks cost codes, creating the bid, uploading drawings, inviting vendors and opening the takeoff. Parts 2 and 3 cover the takeoff screen tool by tool and the estimate from pricing to markups, budget and reports.',
+        poster: '/subtrade-takeoff-estimate-video-poster.webp',
+        posterAlt: 'Play the SubTrade takeoff and estimating walkthrough, a construction plan with every wall type taken off in its own colour',
+        uploadDate: '2026-12-11',
+        duration: 'PT4M24S',
+      },
+      sections: [
+        {
+          eyebrow: 'Cost library',
+          title: 'Your numbers, set up once',
+          isNew: true,
+          body:
+            'Every bid prices from your own cost library: the items you buy and install, the assemblies you build with and the cost codes your money lands in. Set it up once and every estimate after that uses your prices, your production rates and your codes.',
+          checks: [
+            'Items with a short code you type on the takeoff, set as material, labour or both',
+            'Each item reads Quantity 1, 2 or 3 from the condition, so board follows both sides or one side and studs follow the length',
+            'Covers the wall, runs along it, spaced so many inches on centre, or each',
+            'Bought in bundles, sheets or boxes, with waste and the sizes you order',
+            'Labour from a production rate and crew rate, or a set cost per unit',
+            'Material and labour cost codes, linked to QuickBooks or kept in SubTrade',
+          ],
+          images: ['/subtrade-cost-library-item-quantity.webp'],
+          imageAlt: 'Editing a 5/8 inch Type X gypsum board item in the SubTrade cost library: covers the wall or ceiling, uses Quantity 2 from the condition, 5% waste, and a Try it on panel working out 945 square feet and 30 sheets for a sample wall',
+          browser: true,
+        },
+        {
+          eyebrow: 'Assemblies',
+          title: 'Type one code, get the whole wall',
+          flip: true,
+          body:
+            'Assemblies group your items the way you build. A 3-5/8 inch wall brings in the track, slotted track, studs, bridging, anchors, screws and framing labour in one go. On the takeoff you type the assembly code once, and every item works out its own quantity from what you measure.',
+          checks: [
+            'Assemblies for walls, ceilings, bulkheads and anything you build over and over',
+            'Times sets how often an item goes on, like three coats of mud',
+            'No quantities to type: every item reads the condition',
+            'Trades hold the hourly rate for each crew',
+            'Sections group the work for your reports',
+          ],
+          images: ['/subtrade-cost-library-assembly.webp'],
+          imageAlt: 'A 3-5/8 inch 25 gauge track assembly in the SubTrade cost library listing its track, slotted track, studs, bridging channel, anchors, screws and framing labour items',
+          browser: true,
+        },
+        {
+          eyebrow: 'Takeoff',
+          title: 'Take off on the real drawings',
+          body:
+            'Open the takeoff from the tender and pick the drawing set. Every sheet is named and scaled for you, straight off the title blocks. Walls go on the construction plan on the centre of the wall, ceilings go on the reflected ceiling plan, and the quantities count up as you click.',
+          checks: [
+            'Sheet numbers, names and scales read automatically from the title blocks',
+            'Linear for walls and bulkheads, area for ceilings and floors, count for doors and fixtures',
+            'Repeat a unit takeoff on other sheets at each sheet’s own scale',
+            'Circles and curves for round walls and arcs',
+            'More than one scale on the same sheet',
+            'This sheet and whole job totals for every condition',
+          ],
+          images: ['/subtrade-takeoff-software-wall-takeoff.webp'],
+          imageAlt: 'The SubTrade takeoff screen on a daycare construction plan, with interior wall types taken off in their own colours and the conditions panel showing linear feet and square feet for each wall type',
+          browser: true,
+        },
+        {
+          eyebrow: 'Conditions',
+          title: 'Conditions that hand the estimate the right quantity',
+          flip: true,
+          body:
+            'A condition is anything you take off: a wall type, a ceiling, a door. Set the height and thickness, then choose what it gives the estimate: the length, both sides or one side. Doors and windows come off the board area while the length stays the same.',
+          checks: [
+            'Name, type, height, thickness and slope for rake walls',
+            'Up to three quantities per condition, like length, both sides and one side',
+            'Openings come off the board, not the run',
+            'Round up to whole sheets or boxes',
+            'A condition library to reuse your conditions on every job',
+            'Base bid and alternates kept apart, so alternates never mix into the base price',
+          ],
+          images: ['/subtrade-takeoff-condition-quantities.webp'],
+          imageAlt: 'A wall condition in SubTrade takeoff with its colour, height and the What it gives the estimate section set to length in linear feet, both sides in square feet and one side in square feet',
+          browser: true,
+        },
+        {
+          eyebrow: 'Speed',
+          title: 'Fewer clicks on every sheet',
+          body:
+            'Find walls like this picks up every wall drawn the same way, ready to keep or drop. Doors by tag counts every door off its tag. Subtract takes rooms out of an area, and the Check tool catches sheets with no scale and walls with no height before the bid goes out.',
+          checks: [
+            'Find walls like this, and doors by tag',
+            'Subtract rooms and holes from areas',
+            'Select, move, copy, flip and turn takeoffs, or right click to curve and continue them',
+            'Dimensions, clouds, notes, photos and RFIs marked up right on the drawing',
+            'PDF snap, ortho and opening sizes in the status bar',
+            'Team takeoff: see who is working on which sheet',
+          ],
+          images: ['/subtrade-takeoff-find-walls-like-this.webp'],
+          imageAlt: 'Find walls like this in SubTrade takeoff, every W1 interior wall on the construction plan picked up after clicking one wall',
+          browser: true,
+        },
+        {
+          eyebrow: 'Ceilings',
+          title: 'Ceilings and areas on the RCP',
+          flip: true,
+          body:
+            'Ceilings go on the reflected ceiling plan. Click around the area corner to corner and the area and perimeter show the moment you close the shape. Rooms that get a different ceiling come out with Subtract and go on their own condition.',
+          checks: [
+            'Area and perimeter on every shape',
+            'Wall angle and moulding off the perimeter',
+            'T-bar, drywall and specialty ceilings each on their own condition',
+            'Hangers and wire spaced off the area',
+          ],
+          images: ['/subtrade-takeoff-ceiling-rcp-area.webp'],
+          imageAlt: 'Acoustic T-bar ceiling areas taken off on a reflected ceiling plan in SubTrade, with the drywall ceilings and kitchen ceiling subtracted onto their own conditions',
+          browser: true,
+        },
+        {
+          eyebrow: 'Estimate',
+          title: 'Every condition priced from what you measured',
+          body:
+            'The Pricing tab lists every condition from the takeoff with its quantity, unit price and total. Open one to see every item it is built from: what it charges against, its waste, rate and total. Change a quantity on the drawing and the price follows.',
+          checks: [
+            'Material and labour split on every condition',
+            'Manual conditions for work that is not on the drawing',
+            'Update prices from the library only when you choose, so a library change never reprices a bid you already built',
+            'Subs, equipment and other costs on their own tabs',
+            'Materials tab: your buy list with quantities, rates and waste',
+            'Labour tab: every labour code with its production rate and crew hours',
+          ],
+          images: ['/subtrade-estimate-condition-items.webp', '/subtrade-estimate-labour.webp'],
+          imageAlts: [
+            'A wall condition opened on the SubTrade estimate, listing every item with what it charges against, height, spacing, layers, waste, quantity, material price, labour rate and totals',
+            'The Labour tab of a SubTrade estimate with every labour cost code, its quantity, labour rate, production per hour, crew hours and total',
+          ],
+          browser: true,
+        },
+        {
+          eyebrow: 'Markups',
+          title: 'From cost to the number that goes out',
+          flip: true,
+          body:
+            'Markups turn cost into a price. Each band has its own rate for material, labour, subs, equipment and other, so subs can carry a lighter markup than your own crews. Beside the estimate sits the number that goes out, with net cost, markups and margin, and a last check before you send flags anything you missed.',
+          checks: [
+            'Supervision, escalation, tax and burden, per diem, overhead and profit bands',
+            'Separate rates for material, labour, subs, equipment and other',
+            'Additional markups like holdback and draw carrying on the whole bid',
+            'Your margin on screen as you price',
+            'Before you send flags conditions with no quantity or no price',
+            'Alternates priced on their own, outside the base bid',
+          ],
+          images: ['/subtrade-estimate-markups.webp'],
+          imageAlt: 'The Markups tab of a SubTrade estimate with supervision, overhead and profit rates by material, labour, subs, equipment and other, a holdback and draw carrying line, and the number that goes out',
+          browser: true,
+        },
+        {
+          eyebrow: 'Budget and reports',
+          title: 'Win it, and the estimate becomes the budget',
+          body:
+            'The Budget tab lays the estimate out by cost code, with the quantity, the pieces to buy, the rate, the crew hours and the budget for every line. Lock it when the job is awarded. That locked budget becomes your job financials, coming in 2027. Reports give your office, your supplier, your crew and your client what each of them needs.',
+          checks: [
+            'Budget by cost code, in units and in pieces',
+            'Lock the budget when the job is awarded',
+            'Bid summary with unit costs, totals and man hours',
+            'Material and vendor sheet for supplier pricing',
+            'Field report with no money on the page, and a production report with crew days',
+            'Change orders and alternates report for your client',
+          ],
+          images: ['/subtrade-estimate-budget.webp', '/subtrade-estimate-reports.webp'],
+          imageAlts: [
+            'The Budget tab of a SubTrade estimate showing items under their cost code with quantity, cartons to buy, rate, hours and budget, and a Lock this budget button',
+            'The Reports tab of a SubTrade estimate with the bid summary report listing every condition, its quantity, unit cost, total and man hours',
+          ],
+          browser: true,
+        },
+      ],
+      faqs: [
+        ['What is takeoff and estimating software?', 'Takeoff software measures quantities off construction drawings: lengths, areas and counts. Estimating software turns those quantities into a price with material, labour, markups and profit. SubTrade does both in one place, so the quantities you measure price themselves from your own cost library.'],
+        ['Does SubTrade do takeoff and estimating?', 'Yes. Takeoff and estimating are built into Bid Manager. Open the takeoff from the tender, measure the drawings, price the job on the Estimate tab, then send the proposal from the same bid.'],
+        ['Which trades can use SubTrade takeoff?', 'Any trade that measures from drawings. Linear for walls, runs and trim, area for ceilings, floors and coatings, count for doors, fixtures and devices, and repeat for units. Your cost library decides what each measurement costs.'],
+        ['Do I need separate takeoff software?', 'No. The takeoff, the estimate, the proposal and the budget all live in SubTrade, so nothing gets exported from one program and keyed into another.'],
+        ['Can I use my own prices and production rates?', 'Yes. Every bid prices from your cost library: your material prices, your production rates and your crew rates. A library change only reaches a bid when you choose to update it, so a bid you already sent keeps its numbers.'],
+        ['What drawings can I take off?', 'PDF drawing sets. Pick one of the tender’s PDFs or upload one, and the sheet numbers, names and scales are read in the background while you keep working.'],
+        ['How do markups work in SubTrade?', 'Each markup band has its own rate for material, labour, subs, equipment and other, so you can carry subs lighter than your own work. Additional markups like holdback and draw carrying apply to the whole bid, and your margin shows on screen as you price.'],
+        ['Can more than one estimator work on a takeoff?', 'Yes. Several people can work on the same job, and you can see who is working on which sheet.'],
+        ['Does takeoff and estimating cost extra?', 'No. Takeoff and estimating come with SubTrade on every plan, the same as time tracking, Bid Manager and progress billing. No add-on module and no upgrade.'],
+        ['Who built SubTrade takeoff?', 'SubTrade was built in Calgary, Alberta, inside a working commercial drywall and steel stud company, by people who bid and build the work every week.'],
       ],
     },
   },

@@ -1,3 +1,5 @@
+import { TAKEOFF_VIDEOS } from './data';
+
 // Each tutorial lives at /tutorials/<slug> matching the old WordPress URLs.
 // videoId: the YouTube video ID (the part after v= or youtu.be/).
 // Fill in each videoId before launch; pages render a link to the channel until then.
@@ -6,6 +8,77 @@
 // published (optional): YYYY-MM-DD the video went up on YouTube (used for video search results).
 // series (optional): { name, part, of } links the parts with Previous / Next buttons.
 export const tutorials = [
+  {
+    slug: 'takeoff-estimating-cost-library-setup-subtrade-software',
+    title: 'Takeoff & Estimate, Part 1: Set up your bid',
+    blurb: 'Set up your cost library, create the bid, upload the drawings, invite your vendors and open the takeoff.',
+    videoId: TAKEOFF_VIDEOS.part1,
+    published: '2026-12-11',
+    series: { name: 'Takeoff & Estimate', part: 1, of: 3 },
+    content: {
+      lead: `Takeoff and estimating are now in SubTrade, right inside Bid Manager. Part 1 sets up everything a bid prices from: your items, your assemblies and your cost codes.`,
+      learnTitle: `In this part you'll learn how to:`,
+      learn: [
+        `Set up items: the code you type on a takeoff, how each one is counted, and how it's bought and priced`,
+        `Pick which of the condition's quantities each item reads, so board follows both sides or one side and studs follow the length`,
+        `Build assemblies that bring a whole wall in with one code`,
+        `Set up cost codes, trades and sections, linked to QuickBooks or kept in SubTrade`,
+        `Create the bid, upload the drawings, invite your vendors and open the takeoff`,
+      ],
+      body: [
+        `Get the quantity setting right on every item and the rest of the estimate looks after itself. An item that reads Quantity 2 follows whatever the condition puts there.`,
+        `Carry on to Part 2 for the takeoff screen, tool by tool.`,
+      ],
+    },
+  },
+  {
+    slug: 'takeoff-estimating-digital-takeoff-subtrade-software',
+    title: 'Takeoff & Estimate, Part 2: The takeoff, tool by tool',
+    blurb: 'Sheets and scale, conditions, walls, ceilings, counts and every button on the takeoff screen, on real drawings.',
+    videoId: TAKEOFF_VIDEOS.part2,
+    published: '2026-12-11',
+    series: { name: 'Takeoff & Estimate', part: 2, of: 3 },
+    content: {
+      lead: `A real daycare fit-out, taken off sheet by sheet. Every part of the takeoff screen and what it does.`,
+      learnTitle: `In this part you'll learn how to:`,
+      learn: [
+        `Read the sheets: names and scales come straight off the title blocks`,
+        `Make conditions and choose what each one gives the estimate`,
+        `Measure walls on the construction plan, on the centre of the wall`,
+        `Use Find walls like this, doors by tag, Subtract and counts`,
+        `Take off ceilings on the reflected ceiling plan`,
+        `Select, move, right click, Check and Markup`,
+      ],
+      body: [
+        `Every quantity you measure goes straight to the estimate. Walls go on the construction plan and ceilings on the reflected ceiling plan.`,
+        `Carry on to Part 3 to price it.`,
+      ],
+    },
+  },
+  {
+    slug: 'takeoff-estimating-pricing-markups-subtrade-software',
+    title: 'Takeoff & Estimate, Part 3: The estimate',
+    blurb: 'Pricing, subs, equipment, other, materials, labour, markups, alternates, the budget and reports.',
+    videoId: TAKEOFF_VIDEOS.part3,
+    published: '2026-12-11',
+    series: { name: 'Takeoff & Estimate', part: 3, of: 3 },
+    content: {
+      lead: `The takeoff, priced. Every tab of the estimate, all the way to the number that goes out.`,
+      learnTitle: `In this part you'll learn how to:`,
+      learn: [
+        `See what each condition is built from and what it costs`,
+        `Add subs, equipment and other costs where they belong`,
+        `Read the materials buy list and the labour hours behind the bid`,
+        `Set markups by material, labour, subs, equipment and other`,
+        `Price alternates on their own and check Before you send`,
+        `Lock the budget when you win, and print the reports`,
+      ],
+      body: [
+        `The locked budget becomes your job financials, coming in 2027.`,
+        `That wraps up the Takeoff & Estimate series. Next, turn it into a proposal on the Proposal tab.`,
+      ],
+    },
+  },
   {
     slug: 'connect-claude-subtrade-software',
     title: 'Connect Claude to SubTrade',
@@ -263,7 +336,7 @@ export const tutorials = [
         `Turn on auto-chase and work your open follow-ups`,
       ],
       body: [
-        `Takeoff and estimating are coming very soon. For now, the Estimating tab is where your proposals live.`,
+        `Takeoff and estimating are now on the same tender, right before the proposal. Watch the Takeoff & Estimate series to see them.`,
         `That wraps up the Bid Manager series. Download the PDF guide below.`,
       ],
     },

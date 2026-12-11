@@ -23,7 +23,8 @@ Field
 - [Asset Management](https://subtradesoftware.com/construction-management-features/asset-management/): tools, vehicles and equipment tracked to the job they are on
 
 Money
-- [Bid Manager](https://subtradesoftware.com/construction-management-features/bid-manager/): every tender on one board, from invite to award, with proposals and vendor pricing requests. Takeoff and estimating are coming soon.
+- [Bid Manager](https://subtradesoftware.com/construction-management-features/bid-manager/): every tender on one board, from invite to award, with takeoff, estimates, proposals and vendor pricing requests.
+- [Takeoff & Estimates](https://subtradesoftware.com/construction-management-features/takeoff-and-estimating-software/): takeoff and estimating software for subcontractors. Measure real PDF drawings (linear, area, count, repeat), price from your own cost library of items and assemblies, labour by production rate, markups by material, labour, subs, equipment and other, alternates, a budget you lock when the job is won, and bid reports. Included on every plan.
 - [Change Orders](https://subtradesoftware.com/construction-management-features/change-order-management/): priced and sent from the field before the extra work is done
 - [Purchase Orders](https://subtradesoftware.com/tutorials/purchase-orders-approval/): created from the field, approved, and committed against the job budget
 - [Progress Billing](https://subtradesoftware.com/construction-management-features/progress-billing/): draws built from field data, with Canadian holdback handled

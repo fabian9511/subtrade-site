@@ -3,7 +3,7 @@
 // so the number never drifts again. Update public/llms.txt by hand to match.
 
 export const DEFINITION =
-  'SubTrade is field management software for trade subcontractors: GPS time tracking, change orders, crew scheduling, daily logs and progress billing with holdback, $299/month CAD with 5 users included.';
+  'SubTrade is field management software for trade subcontractors: GPS time tracking, takeoff and estimating, change orders, crew scheduling, daily logs and progress billing with holdback, $299/month CAD with 5 users included.';
 
 const F = '/construction-management-features';
 
@@ -23,7 +23,8 @@ export const toolGroups = [
     key: 'money',
     label: 'Money',
     tools: [
-      ['🏆', 'Bid Manager', 'Every tender on one board, with proposals. Takeoff and estimating coming soon.', `${F}/bid-manager`],
+      ['🏆', 'Bid Manager', 'Every tender on one board, with takeoff, estimate and proposal on the bid.', `${F}/bid-manager`],
+      ['📏', 'Takeoff & Estimates', 'Measure real drawings, priced from your own cost library.', `${F}/takeoff-and-estimating-software`],
       ['✍️', 'Custom Proposal + E-Signature', 'Build the proposal from blocks, attach your contract, get it signed online.', `${F}/construction-proposal-software`],
       ['🧾', 'Change Orders', 'Price, send and track extras before the work is done.', `${F}/change-order-management`],
       ['🧰', 'Purchase Orders', 'Commit costs against budgets and see burn instantly.', '/tutorials/purchase-orders-approval'],
@@ -52,7 +53,6 @@ export const TOOL_COUNT = TOOL_NAMES.length;
 // and no link. Not counted in TOOL_COUNT. Move an item into toolGroups (with
 // its page) the day it ships.
 export const COMING_SOON = [
-  ['📐', 'Takeoff & Estimates', 'Plan and aerial view takeoff, priced right in Bid Manager'],
   ['📈', 'Job Costing + QuickBooks', 'Budget vs actual per job, synced to QuickBooks'],
   ['🧾', 'Invoicing', 'Invoice the GC right from the job'],
 ];

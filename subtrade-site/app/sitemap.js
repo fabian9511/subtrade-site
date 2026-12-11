@@ -9,6 +9,7 @@ const pageImages = {
   '': [img('/subtrade-foreman-using-app-jobsite.webp'), img('/subtrade-app-project-tools-home.webp'), img('/subtrade-worker-capturing-site-photo.webp')],
   '/construction-management-features': [img('/subtrade-worker-capturing-site-photo-wide.webp')],
   '/explore-the-app': [img('/subtrade-app-project-tools-home.webp'), img('/subtrade-app-construction-drawing-markup.webp')],
+  '/construction-management-features/takeoff-and-estimating-software': [img('/subtrade-takeoff-software-wall-takeoff.webp'), img('/subtrade-estimate-markups.webp'), img('/subtrade-cost-library-item-quantity.webp')],
   '/construction-management-features/site-photos': [img('/subtrade-before-after-construction-photos.webp'), img('/subtrade-photo-markup-install-access-panel.webp'), img('/subtrade-gps-site-photos-worker.webp')],
   '/construction-management-features/change-order-management': [img('/subtrade-change-order-from-the-field.webp')],
   '/construction-management-features/daily-logs': [img('/subtrade-daily-log-foreman-end-of-day.webp')],

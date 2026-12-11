@@ -16,6 +16,7 @@ const TUTORIALS_FOR = {
   'change-order-management': ['manage-change-orders-subtrade-software', 'purchase-orders-approval'],
   'daily-logs': ['creating-and-submitting-a-daily-report'],
   'progress-billing': ['progress-billing-subtrade-software'],
+  'takeoff-and-estimating-software': ['takeoff-estimating-cost-library-setup-subtrade-software', 'takeoff-estimating-digital-takeoff-subtrade-software', 'takeoff-estimating-pricing-markups-subtrade-software'],
   'bid-manager': ['bid-manager-pipeline-subtrade-software', 'bid-manager-inside-a-tender-subtrade-software', 'bid-manager-proposals-vendors-follow-ups-subtrade-software'],
   'drawings-markups': ['subtrade-tutorial-auto-naming-construction-drawings', 'scheduling-feature-workflow-construction-drawings-upload'],
 };

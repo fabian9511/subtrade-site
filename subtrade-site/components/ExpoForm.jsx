@@ -46,7 +46,7 @@ const GUIDE = {
   trade: {
     ask: '“What trade are you in?”',
     say: {
-      'Drywall / Framing': 'That’s us. We built SubTrade inside our own drywall company here in Calgary. Show Bid Manager and change orders. Takeoff & estimating is coming soon — put them on the list.',
+      'Drywall / Framing': 'That’s us. We built SubTrade inside our own drywall company here in Calgary. Show Bid Manager with takeoff & estimating, and change orders.',
       Electrical: 'Crews spread over many sites: show crew scheduling (drag crews between jobs, they get notified) and GPS clock-in.',
       Plumbing: 'Crews spread over many sites: show crew scheduling and GPS clock-in, then change orders for the extras.',
       'HVAC / Mechanical': 'Show crew scheduling and GPS clock-in, then submittals & RFIs — what’s out, what’s late, who’s holding it.',
@@ -97,7 +97,7 @@ const GUIDE = {
       'Progress billing': 'Draws built from real field data, with holdback handled.',
       'Daily logs & safety': 'Two-minute daily log with weather and manpower; FLHAs and toolbox talks signed on the phone.',
       'Job costing': 'Live labour cost per job today from clock-ins. Full budget vs actual with QuickBooks sync is coming soon.',
-      'Estimating & takeoff': 'Bid Manager today (every tender on one board, proposals with e-signature). Takeoff & estimating coming soon.',
+      'Estimating & takeoff': 'Takeoff on the real drawings, priced from your own cost library, right inside Bid Manager, with proposals and e-signature on the same bid.',
     },
   },
   timeline: {
