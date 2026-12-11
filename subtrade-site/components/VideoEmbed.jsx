@@ -22,7 +22,8 @@ export default function VideoEmbed({ id, title, poster, posterAlt, parts, ratio 
   const ids = parts && parts.length ? parts.map((x) => x.id) : [id];
   const nowId = ids[cur];
   const rest = ids.slice(cur + 1);
-  const src = `https://www.youtube-nocookie.com/embed/${nowId}?autoplay=1&rel=0${rest.length ? `&playlist=${rest.join(',')}` : ''}`;
+  // YouTube starts on the first id in playlist, so the chosen part leads the list.
+  const src = `https://www.youtube-nocookie.com/embed/${nowId}?autoplay=1&rel=0${rest.length ? `&playlist=${[nowId, ...rest].join(',')}` : ''}`;
   const pick = (i) => { setCur(i); setPlaying(true); };
 
   return (

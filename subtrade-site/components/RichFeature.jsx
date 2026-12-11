@@ -60,7 +60,7 @@ export default function RichFeature({ f }) {
             <div className="hs-grid">
               <div className="hs-copy">
                 <p className="eyebrow">{f.name} · SubTrade feature</p>
-                <h1 className="display hs-title">
+                <h1 className={`display hs-title${Math.max(...r.heroTitle.join(' ').split(/\s+/).map((w) => w.length)) > 12 ? ' hs-title-long' : ''}`}>
                   {r.heroTitle[0]}
                   <br />
                   <em>{r.heroTitle[1]}</em>
