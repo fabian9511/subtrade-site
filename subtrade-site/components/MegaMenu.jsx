@@ -16,6 +16,7 @@ const cols = [
       ['📅', 'Crew Scheduling', 'Drag-and-drop crew timelines', '/construction-management-features/construction-crew-scheduling'],
       ['🛡️', 'Safety & Forms', 'Hazard reports & custom forms', '/construction-management-features/safety-custom-forms'],
       ['🔧', 'Asset Management', 'Tools, vehicles & equipment', '/construction-management-features/asset-management'],
+      ['📝', 'Daily Logs', 'Field reports & site diary', '/construction-management-features/daily-logs'],
     ],
   },
   {
@@ -28,7 +29,6 @@ const cols = [
       ['📊', 'Dashboard', 'Live cost & project overview', '/construction-management-features/project-dashboard'],
       ['✅', 'Tasks', 'Kanban boards & punch lists', '/construction-management-features/task-management'],
       ['📐', 'Drawings', 'Plans & markups in the field', '/construction-management-features/drawings-markups'],
-      ['📝', 'Daily Logs', 'Field reports & site diary', '/construction-management-features/daily-logs'],
     ],
   },
   {
