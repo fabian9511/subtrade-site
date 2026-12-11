@@ -1,6 +1,6 @@
 // YouTube IDs for the three-part Takeoff & Estimate walkthrough. Used by the
 // Takeoff & Estimates feature page and the three tutorials in lib/tutorials.js.
-export const TAKEOFF_VIDEOS = { part1: '', part2: '', part3: '' };
+export const TAKEOFF_VIDEOS = { part1: 'sgFNvQvguQM', part2: 'ld7vS769AXc', part3: 'JC7EKk7oLjQ' };
 
 export const SIGNUP = 'https://portal.subtradesoftware.com/signup';
 export const PORTAL = 'https://portal.subtradesoftware.com';
